@@ -1,6 +1,6 @@
 # flowers
 
-This project is for Jooshnee as an apology gift 
+This project is for Jooshnee as a gift 
 
 ## Deployment
 
