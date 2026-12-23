@@ -1,7 +1,6 @@
 # flowers
 
-This project is for all those coders who want to recieve a flower from someone or wants to give
-this is made using claude, so dont give me the creds, give to claude :)
+This project is for Jooshnee as an apology gift 
 
 ## Deployment
 
@@ -20,3 +19,5 @@ also install pyvista and numpy
 
 
 its too much work, i know, but that is what makes it special 💖💖💖
+the .py file took me 1 hour to figure out and rest took like 30 mins each 
+claude did do it but still, i deserve some credit
